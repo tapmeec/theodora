@@ -40,144 +40,146 @@
       transition: transform 0.18s ease, background-color 0.2s ease, border-color 0.2s ease;
     }
     .bio-btn:hover {
-      transform: translateY(-2px);
+      transform: translateY(-1.5px);
     }
     .bio-btn:active {
       transform: scale(0.99);
     }
   </style>
 </head>
-<body class="min-h-screen flex flex-col items-center px-5 py-7 selection:bg-cognac selection:text-bone">
-  <main class="w-full max-w-md mx-auto flex flex-col items-center">
-    <!-- Avatar / Logo Theodora sin margen interno -->
-    <div class="w-20 h-20 rounded-full bg-cognac shadow-sm mb-2.5 overflow-hidden flex items-center justify-center">
-      <img
-        src="logotheodoraa.jpg"
-        alt="Theodora"
-        class="w-full h-full object-cover"
-      />
-    </div>
+<body class="min-h-dvh flex flex-col items-center justify-start px-4 py-5 selection:bg-cognac selection:text-bone">
+  <div class="w-full max-w-[400px] mx-auto flex flex-col items-center">
+    <main class="w-full flex flex-col items-center">
+      <!-- Avatar / Logo Theodora sin margen interno -->
+      <div class="w-24 h-24 rounded-full bg-cognac shadow-sm mb-2.5 overflow-hidden flex items-center justify-center">
+        <img
+          src="logotheodoraa.jpg"
+          alt="Theodora"
+          class="w-full h-full object-cover"
+        />
+      </div>
 
-    <!-- Encabezado editorial -->
-    <h1 class="font-serif text-2xl font-semibold tracking-wide text-ink text-center">
-      Theodora
-    </h1>
-    <p class="text-[11px] uppercase tracking-[0.22em] text-cognacDark font-medium mt-0.5 text-center">
-      @theodora.dsgn
-    </p>
-    <p class="text-xs text-muted text-center mt-1.5 max-w-xs leading-snug">
-      Quiet Design · Piezas pensadas para permanecer · Hecho en Ecuador
-    </p>
+      <!-- Encabezado editorial -->
+      <h1 class="font-serif text-[28px] font-semibold tracking-wide text-ink text-center leading-tight">
+        Theodora
+      </h1>
+      <p class="text-[11px] uppercase tracking-[0.22em] text-cognacDark font-medium mt-0.5 text-center">
+        @theodora.dsgn
+      </p>
+      <p class="text-xs text-muted text-center mt-1.5 max-w-[280px] leading-snug">
+        Quiet Design · Piezas pensadas para permanecer · Hecho en Ecuador
+      </p>
 
-    <!-- Botones principales con formato uniforme -->
-    <div class="w-full flex flex-col gap-2 mt-4">
-      <!-- 1. Guardar contacto (.vcf) -->
+      <!-- Botones principales con formato uniforme -->
+      <div class="w-full flex flex-col gap-2.5 mt-4">
+        <!-- 1. Guardar contacto (.vcf) -->
+        <button
+          type="button"
+          onclick="descargarVCard()"
+          class="bio-btn w-full flex items-center justify-between px-4 py-3 rounded-xl bg-cognac text-bone shadow-sm hover:bg-cognacDark text-left cursor-pointer"
+        >
+          <span class="flex items-center gap-3 min-w-0">
+            <span class="w-8 h-8 shrink-0 rounded-lg bg-bone/15 flex items-center justify-center text-sm">
+              <i class="fa-solid fa-address-card"></i>
+            </span>
+            <span class="min-w-0">
+              <span class="block text-xs font-semibold leading-tight truncate">Guardar contacto</span>
+              <span class="block text-[10.5px] text-bone/90 mt-0.5 truncate">Agrega Theodora a tu app de contactos</span>
+            </span>
+          </span>
+          <i class="fa-solid fa-arrow-up-right-from-square text-[11px] opacity-85 ml-2 shrink-0"></i>
+        </button>
+
+        <!-- 2. WhatsApp -->
+        <a
+          href="https://wa.me/593985536639?text=Hola%20Theodora%2C%20vi%20su%20perfil%20y%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bio-btn w-full flex items-center justify-between px-4 py-3 rounded-xl bg-parchment border border-ink/10 text-ink hover:border-cognac/60 hover:bg-[#EFEAE3]"
+        >
+          <span class="flex items-center gap-3 min-w-0">
+            <span class="w-8 h-8 shrink-0 rounded-lg bg-crimson text-bone flex items-center justify-center text-sm">
+              <i class="fa-brands fa-whatsapp"></i>
+            </span>
+            <span class="min-w-0">
+              <span class="block text-xs font-semibold leading-tight truncate">WhatsApp</span>
+              <span class="block text-[10.5px] text-muted mt-0.5 truncate">Atención personalizada · Asesoría directa</span>
+            </span>
+          </span>
+          <i class="fa-solid fa-chevron-right text-[11px] text-muted ml-2 shrink-0"></i>
+        </a>
+
+        <!-- 3. Instagram -->
+        <a
+          href="https://www.instagram.com/theodora.dsgn/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bio-btn w-full flex items-center justify-between px-4 py-3 rounded-xl bg-parchment border border-ink/10 text-ink hover:border-cognac/60 hover:bg-[#EFEAE3]"
+        >
+          <span class="flex items-center gap-3 min-w-0">
+            <span class="w-8 h-8 shrink-0 rounded-lg bg-ink text-bone flex items-center justify-center text-sm">
+              <i class="fa-brands fa-instagram"></i>
+            </span>
+            <span class="min-w-0">
+              <span class="block text-xs font-semibold leading-tight truncate">Instagram</span>
+              <span class="block text-[10.5px] text-muted mt-0.5 truncate">@theodora.dsgn</span>
+            </span>
+          </span>
+          <i class="fa-solid fa-chevron-right text-[11px] text-muted ml-2 shrink-0"></i>
+        </a>
+
+        <!-- 4. Shopping Guide Bags Theodora 2026 -->
+        <a
+          href="https://canva.link/z4imerkhkqm3wlo"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bio-btn w-full flex items-center justify-between px-4 py-3 rounded-xl bg-parchment border border-ink/10 text-ink hover:border-cognac/60 hover:bg-[#EFEAE3]"
+        >
+          <span class="flex items-center gap-3 min-w-0">
+            <span class="w-8 h-8 shrink-0 rounded-lg bg-ink text-bone flex items-center justify-center text-sm">
+              <i class="fa-solid fa-bag-shopping"></i>
+            </span>
+            <span class="min-w-0">
+              <span class="block text-xs font-semibold leading-tight truncate">Shopping Guide Bags Theodora 2026</span>
+              <span class="block text-[10.5px] text-muted mt-0.5 truncate">Explora la guía de bolsos</span>
+            </span>
+          </span>
+          <i class="fa-solid fa-chevron-right text-[11px] text-muted ml-2 shrink-0"></i>
+        </a>
+
+        <!-- 5. Catálogo Accesorios Theodora 2026 -->
+        <a
+          href="https://canva.link/3kkbzrbmq412ff5"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bio-btn w-full flex items-center justify-between px-4 py-3 rounded-xl bg-parchment border border-ink/10 text-ink hover:border-cognac/60 hover:bg-[#EFEAE3]"
+        >
+          <span class="flex items-center gap-3 min-w-0">
+            <span class="w-8 h-8 shrink-0 rounded-lg bg-cognac text-bone flex items-center justify-center text-sm">
+              <i class="fa-solid fa-gem"></i>
+            </span>
+            <span class="min-w-0">
+              <span class="block text-xs font-semibold leading-tight truncate">Catálogo Accesorios Theodora 2026</span>
+              <span class="block text-[10.5px] text-muted mt-0.5 truncate">Descubre la colección de accesorios</span>
+            </span>
+          </span>
+          <i class="fa-solid fa-chevron-right text-[11px] text-muted ml-2 shrink-0"></i>
+        </a>
+      </div>
+    </main>
+
+    <!-- Pie con logo Tap Me y su vCard -->
+    <footer class="w-full mt-3 pt-0.5 flex justify-center">
       <button
         type="button"
-        onclick="descargarVCard()"
-        class="bio-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-cognac text-bone shadow-sm hover:bg-cognacDark text-left cursor-pointer"
+        onclick="descargarVCardTapMe()"
+        title="Guardar contacto de TAPME tarjetas digitales NFC"
+        class="inline-flex items-center justify-center opacity-95 hover:opacity-100 transition-opacity cursor-pointer bg-transparent border-0 p-0"
       >
-        <span class="flex items-center gap-3 min-w-0">
-          <span class="w-8 h-8 shrink-0 rounded-lg bg-bone/15 flex items-center justify-center text-sm">
-            <i class="fa-solid fa-address-card"></i>
-          </span>
-          <span class="truncate">
-            <span class="block text-xs font-semibold leading-tight truncate">Guardar contacto</span>
-            <span class="block text-[10px] text-bone/90 mt-0.5 truncate">Agrega Theodora a tu app de contactos</span>
-          </span>
-        </span>
-        <i class="fa-solid fa-arrow-up-right-from-square text-[11px] opacity-80 ml-2 shrink-0"></i>
+        <img src="logotapme.png" alt="Tap Me" class="w-36 h-auto object-contain" />
       </button>
-
-      <!-- 2. WhatsApp -->
-      <a
-        href="https://wa.me/593985536639?text=Hola%20Theodora%2C%20vi%20su%20perfil%20y%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n."
-        target="_blank"
-        rel="noopener noreferrer"
-        class="bio-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-parchment border border-ink/10 text-ink hover:border-cognac/60 hover:bg-[#EFEAE3]"
-      >
-        <span class="flex items-center gap-3 min-w-0">
-          <span class="w-8 h-8 shrink-0 rounded-lg bg-crimson text-bone flex items-center justify-center text-sm">
-            <i class="fa-brands fa-whatsapp"></i>
-          </span>
-          <span class="truncate">
-            <span class="block text-xs font-semibold leading-tight truncate">WhatsApp</span>
-            <span class="block text-[10px] text-muted mt-0.5 truncate">Atención personalizada · Asesoría directa</span>
-          </span>
-        </span>
-        <i class="fa-solid fa-chevron-right text-[11px] text-muted ml-2 shrink-0"></i>
-      </a>
-
-      <!-- 3. Instagram -->
-      <a
-        href="https://www.instagram.com/theodora.dsgn/"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="bio-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-parchment border border-ink/10 text-ink hover:border-cognac/60 hover:bg-[#EFEAE3]"
-      >
-        <span class="flex items-center gap-3 min-w-0">
-          <span class="w-8 h-8 shrink-0 rounded-lg bg-ink text-bone flex items-center justify-center text-sm">
-            <i class="fa-brands fa-instagram"></i>
-          </span>
-          <span class="truncate">
-            <span class="block text-xs font-semibold leading-tight truncate">Instagram</span>
-            <span class="block text-[10px] text-muted mt-0.5 truncate">@theodora.dsgn</span>
-          </span>
-        </span>
-        <i class="fa-solid fa-chevron-right text-[11px] text-muted ml-2 shrink-0"></i>
-      </a>
-
-      <!-- 4. Shopping Guide Bags Theodora 2026 -->
-      <a
-        href="https://canva.link/z4imerkhkqm3wlo"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="bio-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-parchment border border-ink/10 text-ink hover:border-cognac/60 hover:bg-[#EFEAE3]"
-      >
-        <span class="flex items-center gap-3 min-w-0">
-          <span class="w-8 h-8 shrink-0 rounded-lg bg-ink text-bone flex items-center justify-center text-sm">
-            <i class="fa-solid fa-bag-shopping"></i>
-          </span>
-          <span class="truncate">
-            <span class="block text-xs font-semibold leading-tight truncate">Shopping Guide Bags Theodora 2026</span>
-            <span class="block text-[10px] text-muted mt-0.5 truncate">Explora la guía de bolsos</span>
-          </span>
-        </span>
-        <i class="fa-solid fa-chevron-right text-[11px] text-muted ml-2 shrink-0"></i>
-      </a>
-
-      <!-- 5. Catálogo Accesorios Theodora 2026 -->
-      <a
-        href="https://canva.link/3kkbzrbmq412ff5"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="bio-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-parchment border border-ink/10 text-ink hover:border-cognac/60 hover:bg-[#EFEAE3]"
-      >
-        <span class="flex items-center gap-3 min-w-0">
-          <span class="w-8 h-8 shrink-0 rounded-lg bg-cognac text-bone flex items-center justify-center text-sm">
-            <i class="fa-solid fa-gem"></i>
-          </span>
-          <span class="truncate">
-            <span class="block text-xs font-semibold leading-tight truncate">Catálogo Accesorios Theodora 2026</span>
-            <span class="block text-[10px] text-muted mt-0.5 truncate">Descubre la colección de accesorios</span>
-          </span>
-        </span>
-        <i class="fa-solid fa-chevron-right text-[11px] text-muted ml-2 shrink-0"></i>
-      </a>
-    </div>
-  </main>
-
-  <!-- Pie con logo Tap Me y su vCard -->
-  <footer class="w-full max-w-md mx-auto mt-3 pt-1 pb-2 flex justify-center">
-    <button
-      type="button"
-      onclick="descargarVCardTapMe()"
-      title="Guardar contacto de TAPME tarjetas digitales NFC"
-      class="inline-flex items-center justify-center opacity-90 hover:opacity-100 transition-opacity cursor-pointer bg-transparent border-0 p-0"
-    >
-      <img src="logotapme.png" alt="Tap Me" class="w-36 h-auto object-contain" />
-    </button>
-  </footer>
+    </footer>
+  </div>
 
   <script>
     function descargarVCard() {
